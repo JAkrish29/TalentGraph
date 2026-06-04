@@ -1,0 +1,422 @@
+[
+  {
+    "id": "stress-job-01",
+    "title": "AI Platform Engineer",
+    "department": "AI Infrastructure",
+    "level": "Senior",
+    "location": "Remote",
+    "requiredSkills": [
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems"
+    ],
+    "niceToHaveSkills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-02",
+    "title": "Talent Intelligence Designer",
+    "department": "Design",
+    "level": "Staff",
+    "location": "San Francisco",
+    "requiredSkills": [
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "niceToHaveSkills": [
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-03",
+    "title": "Voice AI Architect",
+    "department": "Recruiting Operations",
+    "level": "Principal",
+    "location": "New York",
+    "requiredSkills": [
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph"
+    ],
+    "niceToHaveSkills": [
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-04",
+    "title": "Hiring Analytics Lead",
+    "department": "Data",
+    "level": "Lead",
+    "location": "Bengaluru",
+    "requiredSkills": [
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI"
+    ],
+    "niceToHaveSkills": [
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-05",
+    "title": "AI Platform Engineer",
+    "department": "AI Infrastructure",
+    "level": "Senior",
+    "location": "Remote",
+    "requiredSkills": [
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase"
+    ],
+    "niceToHaveSkills": [
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-06",
+    "title": "Talent Intelligence Designer",
+    "department": "Design",
+    "level": "Staff",
+    "location": "San Francisco",
+    "requiredSkills": [
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval"
+    ],
+    "niceToHaveSkills": [
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-07",
+    "title": "Voice AI Architect",
+    "department": "Recruiting Operations",
+    "level": "Principal",
+    "location": "New York",
+    "requiredSkills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "niceToHaveSkills": [
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-08",
+    "title": "Hiring Analytics Lead",
+    "department": "Data",
+    "level": "Lead",
+    "location": "Bengaluru",
+    "requiredSkills": [
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility"
+    ],
+    "niceToHaveSkills": [
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-09",
+    "title": "AI Platform Engineer",
+    "department": "AI Infrastructure",
+    "level": "Senior",
+    "location": "Remote",
+    "requiredSkills": [
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design"
+    ],
+    "niceToHaveSkills": [
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-10",
+    "title": "Talent Intelligence Designer",
+    "department": "Design",
+    "level": "Staff",
+    "location": "San Francisco",
+    "requiredSkills": [
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics"
+    ],
+    "niceToHaveSkills": [
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-11",
+    "title": "Voice AI Architect",
+    "department": "Recruiting Operations",
+    "level": "Principal",
+    "location": "New York",
+    "requiredSkills": [
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security"
+    ],
+    "niceToHaveSkills": [
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-12",
+    "title": "Hiring Analytics Lead",
+    "department": "Data",
+    "level": "Lead",
+    "location": "Bengaluru",
+    "requiredSkills": [
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling"
+    ],
+    "niceToHaveSkills": [
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-13",
+    "title": "AI Platform Engineer",
+    "department": "AI Infrastructure",
+    "level": "Senior",
+    "location": "Remote",
+    "requiredSkills": [
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript"
+    ],
+    "niceToHaveSkills": [
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-14",
+    "title": "Talent Intelligence Designer",
+    "department": "Design",
+    "level": "Staff",
+    "location": "San Francisco",
+    "requiredSkills": [
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React"
+    ],
+    "niceToHaveSkills": [
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-15",
+    "title": "Voice AI Architect",
+    "department": "Recruiting Operations",
+    "level": "Principal",
+    "location": "New York",
+    "requiredSkills": [
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration"
+    ],
+    "niceToHaveSkills": [
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-16",
+    "title": "Hiring Analytics Lead",
+    "department": "Data",
+    "level": "Lead",
+    "location": "Bengaluru",
+    "requiredSkills": [
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python"
+    ],
+    "niceToHaveSkills": [
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-17",
+    "title": "AI Platform Engineer",
+    "department": "AI Infrastructure",
+    "level": "Senior",
+    "location": "Remote",
+    "requiredSkills": [
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems"
+    ],
+    "niceToHaveSkills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-18",
+    "title": "Talent Intelligence Designer",
+    "department": "Design",
+    "level": "Staff",
+    "location": "San Francisco",
+    "requiredSkills": [
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "niceToHaveSkills": [
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-19",
+    "title": "Voice AI Architect",
+    "department": "Recruiting Operations",
+    "level": "Principal",
+    "location": "New York",
+    "requiredSkills": [
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph"
+    ],
+    "niceToHaveSkills": [
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  },
+  {
+    "id": "stress-job-20",
+    "title": "Hiring Analytics Lead",
+    "department": "Data",
+    "level": "Lead",
+    "location": "Bengaluru",
+    "requiredSkills": [
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI"
+    ],
+    "niceToHaveSkills": [
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design"
+    ],
+    "description": "Stress-test job description for recruitment intelligence workflow validation."
+  }
+]

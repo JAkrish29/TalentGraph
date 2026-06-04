@@ -1,0 +1,1452 @@
+[
+  {
+    "id": "transcript-cand-01",
+    "candidateId": "cand-01",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 128,
+    "confidence": 72,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-02",
+    "candidateId": "cand-02",
+    "jobId": "job-product-designer",
+    "speakingPace": 129,
+    "confidence": 73,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-03",
+    "candidateId": "cand-03",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 130,
+    "confidence": 74,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-04",
+    "candidateId": "cand-04",
+    "jobId": "job-product-designer",
+    "speakingPace": 131,
+    "confidence": 75,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-05",
+    "candidateId": "cand-05",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 132,
+    "confidence": 76,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-06",
+    "candidateId": "cand-06",
+    "jobId": "job-product-designer",
+    "speakingPace": 133,
+    "confidence": 77,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-07",
+    "candidateId": "cand-07",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 134,
+    "confidence": 78,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-08",
+    "candidateId": "cand-08",
+    "jobId": "job-product-designer",
+    "speakingPace": 135,
+    "confidence": 79,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-09",
+    "candidateId": "cand-09",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 136,
+    "confidence": 80,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-10",
+    "candidateId": "cand-10",
+    "jobId": "job-product-designer",
+    "speakingPace": 137,
+    "confidence": 81,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-11",
+    "candidateId": "cand-11",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 138,
+    "confidence": 82,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-12",
+    "candidateId": "cand-12",
+    "jobId": "job-product-designer",
+    "speakingPace": 139,
+    "confidence": 83,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-13",
+    "candidateId": "cand-13",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 140,
+    "confidence": 84,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-14",
+    "candidateId": "cand-14",
+    "jobId": "job-product-designer",
+    "speakingPace": 141,
+    "confidence": 85,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-15",
+    "candidateId": "cand-15",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 142,
+    "confidence": 86,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-16",
+    "candidateId": "cand-16",
+    "jobId": "job-product-designer",
+    "speakingPace": 143,
+    "confidence": 87,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-17",
+    "candidateId": "cand-17",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 144,
+    "confidence": 88,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-18",
+    "candidateId": "cand-18",
+    "jobId": "job-product-designer",
+    "speakingPace": 145,
+    "confidence": 89,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-19",
+    "candidateId": "cand-19",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 128,
+    "confidence": 90,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-20",
+    "candidateId": "cand-20",
+    "jobId": "job-product-designer",
+    "speakingPace": 129,
+    "confidence": 91,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-21",
+    "candidateId": "cand-21",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 130,
+    "confidence": 92,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-22",
+    "candidateId": "cand-22",
+    "jobId": "job-product-designer",
+    "speakingPace": 131,
+    "confidence": 72,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-23",
+    "candidateId": "cand-23",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 132,
+    "confidence": 73,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-24",
+    "candidateId": "cand-24",
+    "jobId": "job-product-designer",
+    "speakingPace": 133,
+    "confidence": 74,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-25",
+    "candidateId": "cand-25",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 134,
+    "confidence": 75,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-26",
+    "candidateId": "cand-26",
+    "jobId": "job-product-designer",
+    "speakingPace": 135,
+    "confidence": 76,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-27",
+    "candidateId": "cand-27",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 136,
+    "confidence": 77,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-28",
+    "candidateId": "cand-28",
+    "jobId": "job-product-designer",
+    "speakingPace": 137,
+    "confidence": 78,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-29",
+    "candidateId": "cand-29",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 138,
+    "confidence": 79,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-30",
+    "candidateId": "cand-30",
+    "jobId": "job-product-designer",
+    "speakingPace": 139,
+    "confidence": 80,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-31",
+    "candidateId": "cand-31",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 140,
+    "confidence": 81,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-32",
+    "candidateId": "cand-32",
+    "jobId": "job-product-designer",
+    "speakingPace": 141,
+    "confidence": 82,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-33",
+    "candidateId": "cand-33",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 142,
+    "confidence": 83,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-34",
+    "candidateId": "cand-34",
+    "jobId": "job-product-designer",
+    "speakingPace": 143,
+    "confidence": 84,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-35",
+    "candidateId": "cand-35",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 144,
+    "confidence": 85,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-36",
+    "candidateId": "cand-36",
+    "jobId": "job-product-designer",
+    "speakingPace": 145,
+    "confidence": 86,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-37",
+    "candidateId": "cand-37",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 128,
+    "confidence": 87,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-38",
+    "candidateId": "cand-38",
+    "jobId": "job-product-designer",
+    "speakingPace": 129,
+    "confidence": 88,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-39",
+    "candidateId": "cand-39",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 130,
+    "confidence": 89,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-40",
+    "candidateId": "cand-40",
+    "jobId": "job-product-designer",
+    "speakingPace": 131,
+    "confidence": 90,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-41",
+    "candidateId": "cand-41",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 132,
+    "confidence": 91,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-42",
+    "candidateId": "cand-42",
+    "jobId": "job-product-designer",
+    "speakingPace": 133,
+    "confidence": 92,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-43",
+    "candidateId": "cand-43",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 134,
+    "confidence": 72,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-44",
+    "candidateId": "cand-44",
+    "jobId": "job-product-designer",
+    "speakingPace": 135,
+    "confidence": 73,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-45",
+    "candidateId": "cand-45",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 136,
+    "confidence": 74,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-46",
+    "candidateId": "cand-46",
+    "jobId": "job-product-designer",
+    "speakingPace": 137,
+    "confidence": 75,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-47",
+    "candidateId": "cand-47",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 138,
+    "confidence": 76,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-48",
+    "candidateId": "cand-48",
+    "jobId": "job-product-designer",
+    "speakingPace": 139,
+    "confidence": 77,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-49",
+    "candidateId": "cand-49",
+    "jobId": "job-ai-platform-staff",
+    "speakingPace": 140,
+    "confidence": 78,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "transcript-cand-50",
+    "candidateId": "cand-50",
+    "jobId": "job-product-designer",
+    "speakingPace": 141,
+    "confidence": 79,
+    "turns": [
+      {
+        "speaker": "agent",
+        "text": "Walk me through a high-stakes technical decision you owned.",
+        "seconds": 8
+      },
+      {
+        "speaker": "candidate",
+        "text": "I led a migration from brittle prompt chains to a typed workflow with retries, trace logs, and evaluator gates.",
+        "seconds": 52
+      },
+      {
+        "speaker": "agent",
+        "text": "How did you measure quality?",
+        "seconds": 6
+      },
+      {
+        "speaker": "candidate",
+        "text": "We tracked factuality, latency, override rate, and recruiter satisfaction, then reviewed edge cases weekly.",
+        "seconds": 45
+      }
+    ]
+  }
+]

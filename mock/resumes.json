@@ -1,0 +1,1525 @@
+[
+  {
+    "id": "resume-cand-01",
+    "candidateId": "cand-01",
+    "fileName": "maya-raman.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-02",
+    "candidateId": "cand-02",
+    "fileName": "ethan-brooks.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-03",
+    "candidateId": "cand-03",
+    "fileName": "aisha-chen.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-04",
+    "candidateId": "cand-04",
+    "fileName": "noah-patel.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-05",
+    "candidateId": "cand-05",
+    "fileName": "sofia-alvarez.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-06",
+    "candidateId": "cand-06",
+    "fileName": "liam-o'connor.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-07",
+    "candidateId": "cand-07",
+    "fileName": "priya-shah.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-08",
+    "candidateId": "cand-08",
+    "fileName": "daniel-kim.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-09",
+    "candidateId": "cand-09",
+    "fileName": "amara-okafor.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-10",
+    "candidateId": "cand-10",
+    "fileName": "lucas-moreau.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-11",
+    "candidateId": "cand-11",
+    "fileName": "maya-raman.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-12",
+    "candidateId": "cand-12",
+    "fileName": "ethan-brooks.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-13",
+    "candidateId": "cand-13",
+    "fileName": "aisha-chen.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-14",
+    "candidateId": "cand-14",
+    "fileName": "noah-patel.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-15",
+    "candidateId": "cand-15",
+    "fileName": "sofia-alvarez.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-16",
+    "candidateId": "cand-16",
+    "fileName": "liam-o'connor.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-17",
+    "candidateId": "cand-17",
+    "fileName": "priya-shah.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-18",
+    "candidateId": "cand-18",
+    "fileName": "daniel-kim.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-19",
+    "candidateId": "cand-19",
+    "fileName": "amara-okafor.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-20",
+    "candidateId": "cand-20",
+    "fileName": "lucas-moreau.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-21",
+    "candidateId": "cand-21",
+    "fileName": "maya-raman.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-22",
+    "candidateId": "cand-22",
+    "fileName": "ethan-brooks.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-23",
+    "candidateId": "cand-23",
+    "fileName": "aisha-chen.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-24",
+    "candidateId": "cand-24",
+    "fileName": "noah-patel.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-25",
+    "candidateId": "cand-25",
+    "fileName": "sofia-alvarez.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-26",
+    "candidateId": "cand-26",
+    "fileName": "liam-o'connor.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-27",
+    "candidateId": "cand-27",
+    "fileName": "priya-shah.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-28",
+    "candidateId": "cand-28",
+    "fileName": "daniel-kim.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-29",
+    "candidateId": "cand-29",
+    "fileName": "amara-okafor.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-30",
+    "candidateId": "cand-30",
+    "fileName": "lucas-moreau.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-31",
+    "candidateId": "cand-31",
+    "fileName": "maya-raman.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-32",
+    "candidateId": "cand-32",
+    "fileName": "ethan-brooks.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-33",
+    "candidateId": "cand-33",
+    "fileName": "aisha-chen.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-34",
+    "candidateId": "cand-34",
+    "fileName": "noah-patel.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-35",
+    "candidateId": "cand-35",
+    "fileName": "sofia-alvarez.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-36",
+    "candidateId": "cand-36",
+    "fileName": "liam-o'connor.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-37",
+    "candidateId": "cand-37",
+    "fileName": "priya-shah.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-38",
+    "candidateId": "cand-38",
+    "fileName": "daniel-kim.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-39",
+    "candidateId": "cand-39",
+    "fileName": "amara-okafor.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-40",
+    "candidateId": "cand-40",
+    "fileName": "lucas-moreau.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-41",
+    "candidateId": "cand-41",
+    "fileName": "maya-raman.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-42",
+    "candidateId": "cand-42",
+    "fileName": "ethan-brooks.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-43",
+    "candidateId": "cand-43",
+    "fileName": "aisha-chen.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-44",
+    "candidateId": "cand-44",
+    "fileName": "noah-patel.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-45",
+    "candidateId": "cand-45",
+    "fileName": "sofia-alvarez.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-46",
+    "candidateId": "cand-46",
+    "fileName": "liam-o'connor.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-47",
+    "candidateId": "cand-47",
+    "fileName": "priya-shah.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-48",
+    "candidateId": "cand-48",
+    "fileName": "daniel-kim.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation",
+        "Voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-49",
+    "candidateId": "cand-49",
+    "fileName": "amara-okafor.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  },
+  {
+    "id": "resume-cand-50",
+    "candidateId": "cand-50",
+    "fileName": "lucas-moreau.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI Systems specialization"
+      ],
+      "experience": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "skills": [
+        "TypeScript",
+        "LLM workflows",
+        "React",
+        "Evaluation"
+      ],
+      "achievements": [
+        "Led production AI workflow rollout across multiple teams",
+        "Strong evidence of structured problem solving",
+        "Clear cross-functional communication patterns"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ]
+    }
+  }
+]

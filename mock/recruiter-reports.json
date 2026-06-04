@@ -1,0 +1,302 @@
+[
+  {
+    "id": "report-cand-01",
+    "candidateId": "cand-01",
+    "title": "Maya Raman hiring recommendation",
+    "summary": "Maya Raman is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-02",
+    "candidateId": "cand-02",
+    "title": "Ethan Brooks hiring recommendation",
+    "summary": "Ethan Brooks is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-03",
+    "candidateId": "cand-03",
+    "title": "Aisha Chen hiring recommendation",
+    "summary": "Aisha Chen is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-04",
+    "candidateId": "cand-04",
+    "title": "Noah Patel hiring recommendation",
+    "summary": "Noah Patel is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-05",
+    "candidateId": "cand-05",
+    "title": "Sofia Alvarez hiring recommendation",
+    "summary": "Sofia Alvarez is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-06",
+    "candidateId": "cand-06",
+    "title": "Liam O'Connor hiring recommendation",
+    "summary": "Liam O'Connor is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-07",
+    "candidateId": "cand-07",
+    "title": "Priya Shah hiring recommendation",
+    "summary": "Priya Shah is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-08",
+    "candidateId": "cand-08",
+    "title": "Daniel Kim hiring recommendation",
+    "summary": "Daniel Kim is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-09",
+    "candidateId": "cand-09",
+    "title": "Amara Okafor hiring recommendation",
+    "summary": "Amara Okafor is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-10",
+    "candidateId": "cand-10",
+    "title": "Lucas Moreau hiring recommendation",
+    "summary": "Lucas Moreau is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-11",
+    "candidateId": "cand-11",
+    "title": "Maya Raman hiring recommendation",
+    "summary": "Maya Raman is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-12",
+    "candidateId": "cand-12",
+    "title": "Ethan Brooks hiring recommendation",
+    "summary": "Ethan Brooks is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-13",
+    "candidateId": "cand-13",
+    "title": "Aisha Chen hiring recommendation",
+    "summary": "Aisha Chen is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-14",
+    "candidateId": "cand-14",
+    "title": "Noah Patel hiring recommendation",
+    "summary": "Noah Patel is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-15",
+    "candidateId": "cand-15",
+    "title": "Sofia Alvarez hiring recommendation",
+    "summary": "Sofia Alvarez is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-16",
+    "candidateId": "cand-16",
+    "title": "Liam O'Connor hiring recommendation",
+    "summary": "Liam O'Connor is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-17",
+    "candidateId": "cand-17",
+    "title": "Priya Shah hiring recommendation",
+    "summary": "Priya Shah is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-18",
+    "candidateId": "cand-18",
+    "title": "Daniel Kim hiring recommendation",
+    "summary": "Daniel Kim is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-19",
+    "candidateId": "cand-19",
+    "title": "Amara Okafor hiring recommendation",
+    "summary": "Amara Okafor is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-20",
+    "candidateId": "cand-20",
+    "title": "Lucas Moreau hiring recommendation",
+    "summary": "Lucas Moreau is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-21",
+    "candidateId": "cand-21",
+    "title": "Maya Raman hiring recommendation",
+    "summary": "Maya Raman is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-22",
+    "candidateId": "cand-22",
+    "title": "Ethan Brooks hiring recommendation",
+    "summary": "Ethan Brooks is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-23",
+    "candidateId": "cand-23",
+    "title": "Aisha Chen hiring recommendation",
+    "summary": "Aisha Chen is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-24",
+    "candidateId": "cand-24",
+    "title": "Noah Patel hiring recommendation",
+    "summary": "Noah Patel is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-25",
+    "candidateId": "cand-25",
+    "title": "Sofia Alvarez hiring recommendation",
+    "summary": "Sofia Alvarez is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-26",
+    "candidateId": "cand-26",
+    "title": "Liam O'Connor hiring recommendation",
+    "summary": "Liam O'Connor is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-27",
+    "candidateId": "cand-27",
+    "title": "Priya Shah hiring recommendation",
+    "summary": "Priya Shah is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-28",
+    "candidateId": "cand-28",
+    "title": "Daniel Kim hiring recommendation",
+    "summary": "Daniel Kim is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-29",
+    "candidateId": "cand-29",
+    "title": "Amara Okafor hiring recommendation",
+    "summary": "Amara Okafor is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-30",
+    "candidateId": "cand-30",
+    "title": "Lucas Moreau hiring recommendation",
+    "summary": "Lucas Moreau is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-31",
+    "candidateId": "cand-31",
+    "title": "Maya Raman hiring recommendation",
+    "summary": "Maya Raman is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-32",
+    "candidateId": "cand-32",
+    "title": "Ethan Brooks hiring recommendation",
+    "summary": "Ethan Brooks is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-33",
+    "candidateId": "cand-33",
+    "title": "Aisha Chen hiring recommendation",
+    "summary": "Aisha Chen is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-34",
+    "candidateId": "cand-34",
+    "title": "Noah Patel hiring recommendation",
+    "summary": "Noah Patel is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-35",
+    "candidateId": "cand-35",
+    "title": "Sofia Alvarez hiring recommendation",
+    "summary": "Sofia Alvarez is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-36",
+    "candidateId": "cand-36",
+    "title": "Liam O'Connor hiring recommendation",
+    "summary": "Liam O'Connor is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-37",
+    "candidateId": "cand-37",
+    "title": "Priya Shah hiring recommendation",
+    "summary": "Priya Shah is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-38",
+    "candidateId": "cand-38",
+    "title": "Daniel Kim hiring recommendation",
+    "summary": "Daniel Kim is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-39",
+    "candidateId": "cand-39",
+    "title": "Amara Okafor hiring recommendation",
+    "summary": "Amara Okafor is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-40",
+    "candidateId": "cand-40",
+    "title": "Lucas Moreau hiring recommendation",
+    "summary": "Lucas Moreau is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-41",
+    "candidateId": "cand-41",
+    "title": "Maya Raman hiring recommendation",
+    "summary": "Maya Raman is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-42",
+    "candidateId": "cand-42",
+    "title": "Ethan Brooks hiring recommendation",
+    "summary": "Ethan Brooks is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-43",
+    "candidateId": "cand-43",
+    "title": "Aisha Chen hiring recommendation",
+    "summary": "Aisha Chen is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-44",
+    "candidateId": "cand-44",
+    "title": "Noah Patel hiring recommendation",
+    "summary": "Noah Patel is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-45",
+    "candidateId": "cand-45",
+    "title": "Sofia Alvarez hiring recommendation",
+    "summary": "Sofia Alvarez is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-46",
+    "candidateId": "cand-46",
+    "title": "Liam O'Connor hiring recommendation",
+    "summary": "Liam O'Connor is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-47",
+    "candidateId": "cand-47",
+    "title": "Priya Shah hiring recommendation",
+    "summary": "Priya Shah is a promising candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-48",
+    "candidateId": "cand-48",
+    "title": "Daniel Kim hiring recommendation",
+    "summary": "Daniel Kim is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-49",
+    "candidateId": "cand-49",
+    "title": "Amara Okafor hiring recommendation",
+    "summary": "Amara Okafor is a high-confidence candidate with strong fit signals and reviewable risk factors."
+  },
+  {
+    "id": "report-cand-50",
+    "candidateId": "cand-50",
+    "title": "Lucas Moreau hiring recommendation",
+    "summary": "Lucas Moreau is a promising candidate with strong fit signals and reviewable risk factors."
+  }
+]

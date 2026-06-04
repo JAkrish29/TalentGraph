@@ -1,0 +1,4802 @@
+[
+  {
+    "id": "stress-cand-001",
+    "name": "Stress Candidate 001",
+    "email": "stress-candidate-1@example.com",
+    "location": "San Francisco",
+    "title": "Senior AI Engineer",
+    "stage": "Applied",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 58,
+      "interview": 55,
+      "hiring": 54,
+      "risk": 12
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-002",
+    "name": "Stress Candidate 002",
+    "email": "stress-candidate-2@example.com",
+    "location": "New York",
+    "title": "Staff Platform Engineer",
+    "stage": "Screen",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 69,
+      "interview": 62,
+      "hiring": 67,
+      "risk": 17
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-003",
+    "name": "Stress Candidate 003",
+    "email": "stress-candidate-3@example.com",
+    "location": "Bengaluru",
+    "title": "Principal Product Designer",
+    "stage": "Interview",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 80,
+      "interview": 69,
+      "hiring": 80,
+      "risk": 22
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-004",
+    "name": "Stress Candidate 004",
+    "email": "stress-candidate-4@example.com",
+    "location": "Toronto",
+    "title": "Recruiting Operations Lead",
+    "stage": "Panel",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 91,
+      "interview": 76,
+      "hiring": 93,
+      "risk": 27
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-005",
+    "name": "Stress Candidate 005",
+    "email": "stress-candidate-5@example.com",
+    "location": "London",
+    "title": "Machine Learning Engineer",
+    "stage": "Offer",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 63,
+      "interview": 83,
+      "hiring": 64,
+      "risk": 32
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-006",
+    "name": "Stress Candidate 006",
+    "email": "stress-candidate-6@example.com",
+    "location": "San Francisco",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Hired",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 74,
+      "interview": 90,
+      "hiring": 77,
+      "risk": 37
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-007",
+    "name": "Stress Candidate 007",
+    "email": "stress-candidate-7@example.com",
+    "location": "New York",
+    "title": "Senior AI Engineer",
+    "stage": "Rejected",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 85,
+      "interview": 57,
+      "hiring": 90,
+      "risk": 42
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-008",
+    "name": "Stress Candidate 008",
+    "email": "stress-candidate-8@example.com",
+    "location": "Bengaluru",
+    "title": "Staff Platform Engineer",
+    "stage": "Applied",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 96,
+      "interview": 64,
+      "hiring": 61,
+      "risk": 47
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-009",
+    "name": "Stress Candidate 009",
+    "email": "stress-candidate-9@example.com",
+    "location": "Toronto",
+    "title": "Principal Product Designer",
+    "stage": "Screen",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 68,
+      "interview": 71,
+      "hiring": 74,
+      "risk": 52
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-010",
+    "name": "Stress Candidate 010",
+    "email": "stress-candidate-10@example.com",
+    "location": "London",
+    "title": "Recruiting Operations Lead",
+    "stage": "Interview",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 79,
+      "interview": 78,
+      "hiring": 87,
+      "risk": 57
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-011",
+    "name": "Stress Candidate 011",
+    "email": "stress-candidate-11@example.com",
+    "location": "San Francisco",
+    "title": "Machine Learning Engineer",
+    "stage": "Panel",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 90,
+      "interview": 85,
+      "hiring": 58,
+      "risk": 14
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-012",
+    "name": "Stress Candidate 012",
+    "email": "stress-candidate-12@example.com",
+    "location": "New York",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Offer",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 62,
+      "interview": 92,
+      "hiring": 71,
+      "risk": 19
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-013",
+    "name": "Stress Candidate 013",
+    "email": "stress-candidate-13@example.com",
+    "location": "Bengaluru",
+    "title": "Senior AI Engineer",
+    "stage": "Hired",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 73,
+      "interview": 59,
+      "hiring": 84,
+      "risk": 24
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-014",
+    "name": "Stress Candidate 014",
+    "email": "stress-candidate-14@example.com",
+    "location": "Toronto",
+    "title": "Staff Platform Engineer",
+    "stage": "Rejected",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 84,
+      "interview": 66,
+      "hiring": 55,
+      "risk": 29
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-015",
+    "name": "Stress Candidate 015",
+    "email": "stress-candidate-15@example.com",
+    "location": "London",
+    "title": "Principal Product Designer",
+    "stage": "Applied",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 95,
+      "interview": 73,
+      "hiring": 68,
+      "risk": 34
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-016",
+    "name": "Stress Candidate 016",
+    "email": "stress-candidate-16@example.com",
+    "location": "San Francisco",
+    "title": "Recruiting Operations Lead",
+    "stage": "Screen",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 67,
+      "interview": 80,
+      "hiring": 81,
+      "risk": 39
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-017",
+    "name": "Stress Candidate 017",
+    "email": "stress-candidate-17@example.com",
+    "location": "New York",
+    "title": "Machine Learning Engineer",
+    "stage": "Interview",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 78,
+      "interview": 87,
+      "hiring": 94,
+      "risk": 44
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-018",
+    "name": "Stress Candidate 018",
+    "email": "stress-candidate-18@example.com",
+    "location": "Bengaluru",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Panel",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 89,
+      "interview": 94,
+      "hiring": 65,
+      "risk": 49
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-019",
+    "name": "Stress Candidate 019",
+    "email": "stress-candidate-19@example.com",
+    "location": "Toronto",
+    "title": "Senior AI Engineer",
+    "stage": "Offer",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 61,
+      "interview": 61,
+      "hiring": 78,
+      "risk": 54
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-020",
+    "name": "Stress Candidate 020",
+    "email": "stress-candidate-20@example.com",
+    "location": "London",
+    "title": "Staff Platform Engineer",
+    "stage": "Hired",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 72,
+      "interview": 68,
+      "hiring": 91,
+      "risk": 59
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-021",
+    "name": "Stress Candidate 021",
+    "email": "stress-candidate-21@example.com",
+    "location": "San Francisco",
+    "title": "Principal Product Designer",
+    "stage": "Rejected",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 83,
+      "interview": 75,
+      "hiring": 62,
+      "risk": 16
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-022",
+    "name": "Stress Candidate 022",
+    "email": "stress-candidate-22@example.com",
+    "location": "New York",
+    "title": "Recruiting Operations Lead",
+    "stage": "Applied",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 94,
+      "interview": 82,
+      "hiring": 75,
+      "risk": 21
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-023",
+    "name": "Stress Candidate 023",
+    "email": "stress-candidate-23@example.com",
+    "location": "Bengaluru",
+    "title": "Machine Learning Engineer",
+    "stage": "Screen",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 66,
+      "interview": 89,
+      "hiring": 88,
+      "risk": 26
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-024",
+    "name": "Stress Candidate 024",
+    "email": "stress-candidate-24@example.com",
+    "location": "Toronto",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Interview",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 77,
+      "interview": 56,
+      "hiring": 59,
+      "risk": 31
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-025",
+    "name": "Stress Candidate 025",
+    "email": "stress-candidate-25@example.com",
+    "location": "London",
+    "title": "Senior AI Engineer",
+    "stage": "Panel",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 88,
+      "interview": 63,
+      "hiring": 72,
+      "risk": 36
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-026",
+    "name": "Stress Candidate 026",
+    "email": "stress-candidate-26@example.com",
+    "location": "San Francisco",
+    "title": "Staff Platform Engineer",
+    "stage": "Offer",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 60,
+      "interview": 70,
+      "hiring": 85,
+      "risk": 41
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-027",
+    "name": "Stress Candidate 027",
+    "email": "stress-candidate-27@example.com",
+    "location": "New York",
+    "title": "Principal Product Designer",
+    "stage": "Hired",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 71,
+      "interview": 77,
+      "hiring": 56,
+      "risk": 46
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-028",
+    "name": "Stress Candidate 028",
+    "email": "stress-candidate-28@example.com",
+    "location": "Bengaluru",
+    "title": "Recruiting Operations Lead",
+    "stage": "Rejected",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 82,
+      "interview": 84,
+      "hiring": 69,
+      "risk": 51
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-029",
+    "name": "Stress Candidate 029",
+    "email": "stress-candidate-29@example.com",
+    "location": "Toronto",
+    "title": "Machine Learning Engineer",
+    "stage": "Applied",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 93,
+      "interview": 91,
+      "hiring": 82,
+      "risk": 56
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-030",
+    "name": "Stress Candidate 030",
+    "email": "stress-candidate-30@example.com",
+    "location": "London",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Screen",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 65,
+      "interview": 58,
+      "hiring": 95,
+      "risk": 13
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-031",
+    "name": "Stress Candidate 031",
+    "email": "stress-candidate-31@example.com",
+    "location": "San Francisco",
+    "title": "Senior AI Engineer",
+    "stage": "Interview",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 76,
+      "interview": 65,
+      "hiring": 66,
+      "risk": 18
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-032",
+    "name": "Stress Candidate 032",
+    "email": "stress-candidate-32@example.com",
+    "location": "New York",
+    "title": "Staff Platform Engineer",
+    "stage": "Panel",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 87,
+      "interview": 72,
+      "hiring": 79,
+      "risk": 23
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-033",
+    "name": "Stress Candidate 033",
+    "email": "stress-candidate-33@example.com",
+    "location": "Bengaluru",
+    "title": "Principal Product Designer",
+    "stage": "Offer",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 59,
+      "interview": 79,
+      "hiring": 92,
+      "risk": 28
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-034",
+    "name": "Stress Candidate 034",
+    "email": "stress-candidate-34@example.com",
+    "location": "Toronto",
+    "title": "Recruiting Operations Lead",
+    "stage": "Hired",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 70,
+      "interview": 86,
+      "hiring": 63,
+      "risk": 33
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-035",
+    "name": "Stress Candidate 035",
+    "email": "stress-candidate-35@example.com",
+    "location": "London",
+    "title": "Machine Learning Engineer",
+    "stage": "Rejected",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 81,
+      "interview": 93,
+      "hiring": 76,
+      "risk": 38
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-036",
+    "name": "Stress Candidate 036",
+    "email": "stress-candidate-36@example.com",
+    "location": "San Francisco",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Applied",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 92,
+      "interview": 60,
+      "hiring": 89,
+      "risk": 43
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-037",
+    "name": "Stress Candidate 037",
+    "email": "stress-candidate-37@example.com",
+    "location": "New York",
+    "title": "Senior AI Engineer",
+    "stage": "Screen",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 64,
+      "interview": 67,
+      "hiring": 60,
+      "risk": 48
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-038",
+    "name": "Stress Candidate 038",
+    "email": "stress-candidate-38@example.com",
+    "location": "Bengaluru",
+    "title": "Staff Platform Engineer",
+    "stage": "Interview",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 75,
+      "interview": 74,
+      "hiring": 73,
+      "risk": 53
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-039",
+    "name": "Stress Candidate 039",
+    "email": "stress-candidate-39@example.com",
+    "location": "Toronto",
+    "title": "Principal Product Designer",
+    "stage": "Panel",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 86,
+      "interview": 81,
+      "hiring": 86,
+      "risk": 58
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-040",
+    "name": "Stress Candidate 040",
+    "email": "stress-candidate-40@example.com",
+    "location": "London",
+    "title": "Recruiting Operations Lead",
+    "stage": "Offer",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 58,
+      "interview": 88,
+      "hiring": 57,
+      "risk": 15
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-041",
+    "name": "Stress Candidate 041",
+    "email": "stress-candidate-41@example.com",
+    "location": "San Francisco",
+    "title": "Machine Learning Engineer",
+    "stage": "Hired",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 69,
+      "interview": 55,
+      "hiring": 70,
+      "risk": 20
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-042",
+    "name": "Stress Candidate 042",
+    "email": "stress-candidate-42@example.com",
+    "location": "New York",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Rejected",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 80,
+      "interview": 62,
+      "hiring": 83,
+      "risk": 25
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-043",
+    "name": "Stress Candidate 043",
+    "email": "stress-candidate-43@example.com",
+    "location": "Bengaluru",
+    "title": "Senior AI Engineer",
+    "stage": "Applied",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 91,
+      "interview": 69,
+      "hiring": 54,
+      "risk": 30
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-044",
+    "name": "Stress Candidate 044",
+    "email": "stress-candidate-44@example.com",
+    "location": "Toronto",
+    "title": "Staff Platform Engineer",
+    "stage": "Screen",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 63,
+      "interview": 76,
+      "hiring": 67,
+      "risk": 35
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-045",
+    "name": "Stress Candidate 045",
+    "email": "stress-candidate-45@example.com",
+    "location": "London",
+    "title": "Principal Product Designer",
+    "stage": "Interview",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 74,
+      "interview": 83,
+      "hiring": 80,
+      "risk": 40
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-046",
+    "name": "Stress Candidate 046",
+    "email": "stress-candidate-46@example.com",
+    "location": "San Francisco",
+    "title": "Recruiting Operations Lead",
+    "stage": "Panel",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 85,
+      "interview": 90,
+      "hiring": 93,
+      "risk": 45
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-047",
+    "name": "Stress Candidate 047",
+    "email": "stress-candidate-47@example.com",
+    "location": "New York",
+    "title": "Machine Learning Engineer",
+    "stage": "Offer",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 96,
+      "interview": 57,
+      "hiring": 64,
+      "risk": 50
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-048",
+    "name": "Stress Candidate 048",
+    "email": "stress-candidate-48@example.com",
+    "location": "Bengaluru",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Hired",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 68,
+      "interview": 64,
+      "hiring": 77,
+      "risk": 55
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-049",
+    "name": "Stress Candidate 049",
+    "email": "stress-candidate-49@example.com",
+    "location": "Toronto",
+    "title": "Senior AI Engineer",
+    "stage": "Rejected",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 79,
+      "interview": 71,
+      "hiring": 90,
+      "risk": 12
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-050",
+    "name": "Stress Candidate 050",
+    "email": "stress-candidate-50@example.com",
+    "location": "London",
+    "title": "Staff Platform Engineer",
+    "stage": "Applied",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 90,
+      "interview": 78,
+      "hiring": 61,
+      "risk": 17
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-051",
+    "name": "Stress Candidate 051",
+    "email": "stress-candidate-51@example.com",
+    "location": "San Francisco",
+    "title": "Principal Product Designer",
+    "stage": "Screen",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 62,
+      "interview": 85,
+      "hiring": 74,
+      "risk": 22
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-052",
+    "name": "Stress Candidate 052",
+    "email": "stress-candidate-52@example.com",
+    "location": "New York",
+    "title": "Recruiting Operations Lead",
+    "stage": "Interview",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 73,
+      "interview": 92,
+      "hiring": 87,
+      "risk": 27
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-053",
+    "name": "Stress Candidate 053",
+    "email": "stress-candidate-53@example.com",
+    "location": "Bengaluru",
+    "title": "Machine Learning Engineer",
+    "stage": "Panel",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 84,
+      "interview": 59,
+      "hiring": 58,
+      "risk": 32
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-054",
+    "name": "Stress Candidate 054",
+    "email": "stress-candidate-54@example.com",
+    "location": "Toronto",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Offer",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 95,
+      "interview": 66,
+      "hiring": 71,
+      "risk": 37
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-055",
+    "name": "Stress Candidate 055",
+    "email": "stress-candidate-55@example.com",
+    "location": "London",
+    "title": "Senior AI Engineer",
+    "stage": "Hired",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 67,
+      "interview": 73,
+      "hiring": 84,
+      "risk": 42
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-056",
+    "name": "Stress Candidate 056",
+    "email": "stress-candidate-56@example.com",
+    "location": "San Francisco",
+    "title": "Staff Platform Engineer",
+    "stage": "Rejected",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 78,
+      "interview": 80,
+      "hiring": 55,
+      "risk": 47
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-057",
+    "name": "Stress Candidate 057",
+    "email": "stress-candidate-57@example.com",
+    "location": "New York",
+    "title": "Principal Product Designer",
+    "stage": "Applied",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 89,
+      "interview": 87,
+      "hiring": 68,
+      "risk": 52
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-058",
+    "name": "Stress Candidate 058",
+    "email": "stress-candidate-58@example.com",
+    "location": "Bengaluru",
+    "title": "Recruiting Operations Lead",
+    "stage": "Screen",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 61,
+      "interview": 94,
+      "hiring": 81,
+      "risk": 57
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-059",
+    "name": "Stress Candidate 059",
+    "email": "stress-candidate-59@example.com",
+    "location": "Toronto",
+    "title": "Machine Learning Engineer",
+    "stage": "Interview",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 72,
+      "interview": 61,
+      "hiring": 94,
+      "risk": 14
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-060",
+    "name": "Stress Candidate 060",
+    "email": "stress-candidate-60@example.com",
+    "location": "London",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Panel",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 83,
+      "interview": 68,
+      "hiring": 65,
+      "risk": 19
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-061",
+    "name": "Stress Candidate 061",
+    "email": "stress-candidate-61@example.com",
+    "location": "San Francisco",
+    "title": "Senior AI Engineer",
+    "stage": "Offer",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 94,
+      "interview": 75,
+      "hiring": 78,
+      "risk": 24
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-062",
+    "name": "Stress Candidate 062",
+    "email": "stress-candidate-62@example.com",
+    "location": "New York",
+    "title": "Staff Platform Engineer",
+    "stage": "Hired",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 66,
+      "interview": 82,
+      "hiring": 91,
+      "risk": 29
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-063",
+    "name": "Stress Candidate 063",
+    "email": "stress-candidate-63@example.com",
+    "location": "Bengaluru",
+    "title": "Principal Product Designer",
+    "stage": "Rejected",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 77,
+      "interview": 89,
+      "hiring": 62,
+      "risk": 34
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-064",
+    "name": "Stress Candidate 064",
+    "email": "stress-candidate-64@example.com",
+    "location": "Toronto",
+    "title": "Recruiting Operations Lead",
+    "stage": "Applied",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 88,
+      "interview": 56,
+      "hiring": 75,
+      "risk": 39
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-065",
+    "name": "Stress Candidate 065",
+    "email": "stress-candidate-65@example.com",
+    "location": "London",
+    "title": "Machine Learning Engineer",
+    "stage": "Screen",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 60,
+      "interview": 63,
+      "hiring": 88,
+      "risk": 44
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-066",
+    "name": "Stress Candidate 066",
+    "email": "stress-candidate-66@example.com",
+    "location": "San Francisco",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Interview",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 71,
+      "interview": 70,
+      "hiring": 59,
+      "risk": 49
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-067",
+    "name": "Stress Candidate 067",
+    "email": "stress-candidate-67@example.com",
+    "location": "New York",
+    "title": "Senior AI Engineer",
+    "stage": "Panel",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 82,
+      "interview": 77,
+      "hiring": 72,
+      "risk": 54
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-068",
+    "name": "Stress Candidate 068",
+    "email": "stress-candidate-68@example.com",
+    "location": "Bengaluru",
+    "title": "Staff Platform Engineer",
+    "stage": "Offer",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 93,
+      "interview": 84,
+      "hiring": 85,
+      "risk": 59
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-069",
+    "name": "Stress Candidate 069",
+    "email": "stress-candidate-69@example.com",
+    "location": "Toronto",
+    "title": "Principal Product Designer",
+    "stage": "Hired",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 65,
+      "interview": 91,
+      "hiring": 56,
+      "risk": 16
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-070",
+    "name": "Stress Candidate 070",
+    "email": "stress-candidate-70@example.com",
+    "location": "London",
+    "title": "Recruiting Operations Lead",
+    "stage": "Rejected",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 76,
+      "interview": 58,
+      "hiring": 69,
+      "risk": 21
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-071",
+    "name": "Stress Candidate 071",
+    "email": "stress-candidate-71@example.com",
+    "location": "San Francisco",
+    "title": "Machine Learning Engineer",
+    "stage": "Applied",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 87,
+      "interview": 65,
+      "hiring": 82,
+      "risk": 26
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-072",
+    "name": "Stress Candidate 072",
+    "email": "stress-candidate-72@example.com",
+    "location": "New York",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Screen",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 59,
+      "interview": 72,
+      "hiring": 95,
+      "risk": 31
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-073",
+    "name": "Stress Candidate 073",
+    "email": "stress-candidate-73@example.com",
+    "location": "Bengaluru",
+    "title": "Senior AI Engineer",
+    "stage": "Interview",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 70,
+      "interview": 79,
+      "hiring": 66,
+      "risk": 36
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-074",
+    "name": "Stress Candidate 074",
+    "email": "stress-candidate-74@example.com",
+    "location": "Toronto",
+    "title": "Staff Platform Engineer",
+    "stage": "Panel",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 81,
+      "interview": 86,
+      "hiring": 79,
+      "risk": 41
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-075",
+    "name": "Stress Candidate 075",
+    "email": "stress-candidate-75@example.com",
+    "location": "London",
+    "title": "Principal Product Designer",
+    "stage": "Offer",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 92,
+      "interview": 93,
+      "hiring": 92,
+      "risk": 46
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-076",
+    "name": "Stress Candidate 076",
+    "email": "stress-candidate-76@example.com",
+    "location": "San Francisco",
+    "title": "Recruiting Operations Lead",
+    "stage": "Hired",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 64,
+      "interview": 60,
+      "hiring": 63,
+      "risk": 51
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-077",
+    "name": "Stress Candidate 077",
+    "email": "stress-candidate-77@example.com",
+    "location": "New York",
+    "title": "Machine Learning Engineer",
+    "stage": "Rejected",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 75,
+      "interview": 67,
+      "hiring": 76,
+      "risk": 56
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-078",
+    "name": "Stress Candidate 078",
+    "email": "stress-candidate-78@example.com",
+    "location": "Bengaluru",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Applied",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 86,
+      "interview": 74,
+      "hiring": 89,
+      "risk": 13
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-079",
+    "name": "Stress Candidate 079",
+    "email": "stress-candidate-79@example.com",
+    "location": "Toronto",
+    "title": "Senior AI Engineer",
+    "stage": "Screen",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 58,
+      "interview": 81,
+      "hiring": 60,
+      "risk": 18
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-080",
+    "name": "Stress Candidate 080",
+    "email": "stress-candidate-80@example.com",
+    "location": "London",
+    "title": "Staff Platform Engineer",
+    "stage": "Interview",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 69,
+      "interview": 88,
+      "hiring": 73,
+      "risk": 23
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-081",
+    "name": "Stress Candidate 081",
+    "email": "stress-candidate-81@example.com",
+    "location": "San Francisco",
+    "title": "Principal Product Designer",
+    "stage": "Panel",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 80,
+      "interview": 55,
+      "hiring": 86,
+      "risk": 28
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-082",
+    "name": "Stress Candidate 082",
+    "email": "stress-candidate-82@example.com",
+    "location": "New York",
+    "title": "Recruiting Operations Lead",
+    "stage": "Offer",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 91,
+      "interview": 62,
+      "hiring": 57,
+      "risk": 33
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-083",
+    "name": "Stress Candidate 083",
+    "email": "stress-candidate-83@example.com",
+    "location": "Bengaluru",
+    "title": "Machine Learning Engineer",
+    "stage": "Hired",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 63,
+      "interview": 69,
+      "hiring": 70,
+      "risk": 38
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-084",
+    "name": "Stress Candidate 084",
+    "email": "stress-candidate-84@example.com",
+    "location": "Toronto",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Rejected",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 74,
+      "interview": 76,
+      "hiring": 83,
+      "risk": 43
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-085",
+    "name": "Stress Candidate 085",
+    "email": "stress-candidate-85@example.com",
+    "location": "London",
+    "title": "Senior AI Engineer",
+    "stage": "Applied",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 85,
+      "interview": 83,
+      "hiring": 54,
+      "risk": 48
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-086",
+    "name": "Stress Candidate 086",
+    "email": "stress-candidate-86@example.com",
+    "location": "San Francisco",
+    "title": "Staff Platform Engineer",
+    "stage": "Screen",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 96,
+      "interview": 90,
+      "hiring": 67,
+      "risk": 53
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-087",
+    "name": "Stress Candidate 087",
+    "email": "stress-candidate-87@example.com",
+    "location": "New York",
+    "title": "Principal Product Designer",
+    "stage": "Interview",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 68,
+      "interview": 57,
+      "hiring": 80,
+      "risk": 58
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-088",
+    "name": "Stress Candidate 088",
+    "email": "stress-candidate-88@example.com",
+    "location": "Bengaluru",
+    "title": "Recruiting Operations Lead",
+    "stage": "Panel",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 79,
+      "interview": 64,
+      "hiring": 93,
+      "risk": 15
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-089",
+    "name": "Stress Candidate 089",
+    "email": "stress-candidate-89@example.com",
+    "location": "Toronto",
+    "title": "Machine Learning Engineer",
+    "stage": "Offer",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "Supabase",
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 90,
+      "interview": 71,
+      "hiring": 64,
+      "risk": 20
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-090",
+    "name": "Stress Candidate 090",
+    "email": "stress-candidate-90@example.com",
+    "location": "London",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Hired",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "retrieval",
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 62,
+      "interview": 78,
+      "hiring": 77,
+      "risk": 25
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-091",
+    "name": "Stress Candidate 091",
+    "email": "stress-candidate-91@example.com",
+    "location": "San Francisco",
+    "title": "Senior AI Engineer",
+    "stage": "Rejected",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "observability",
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 73,
+      "interview": 85,
+      "hiring": 90,
+      "risk": 30
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-092",
+    "name": "Stress Candidate 092",
+    "email": "stress-candidate-92@example.com",
+    "location": "New York",
+    "title": "Staff Platform Engineer",
+    "stage": "Applied",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "accessibility",
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 84,
+      "interview": 92,
+      "hiring": 61,
+      "risk": 35
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-093",
+    "name": "Stress Candidate 093",
+    "email": "stress-candidate-93@example.com",
+    "location": "Bengaluru",
+    "title": "Principal Product Designer",
+    "stage": "Screen",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "systems design",
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 95,
+      "interview": 59,
+      "hiring": 74,
+      "risk": 40
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-094",
+    "name": "Stress Candidate 094",
+    "email": "stress-candidate-94@example.com",
+    "location": "Toronto",
+    "title": "Recruiting Operations Lead",
+    "stage": "Interview",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "analytics",
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 67,
+      "interview": 66,
+      "hiring": 87,
+      "risk": 45
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-095",
+    "name": "Stress Candidate 095",
+    "email": "stress-candidate-95@example.com",
+    "location": "London",
+    "title": "Machine Learning Engineer",
+    "stage": "Panel",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "security",
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 78,
+      "interview": 73,
+      "hiring": 58,
+      "risk": 50
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-096",
+    "name": "Stress Candidate 096",
+    "email": "stress-candidate-96@example.com",
+    "location": "San Francisco",
+    "title": "Talent Intelligence Analyst",
+    "stage": "Offer",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "data modeling",
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 89,
+      "interview": 80,
+      "hiring": 71,
+      "risk": 55
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-097",
+    "name": "Stress Candidate 097",
+    "email": "stress-candidate-97@example.com",
+    "location": "New York",
+    "title": "Senior AI Engineer",
+    "stage": "Hired",
+    "avatarHue": "#7C3AED",
+    "skills": [
+      "TypeScript",
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Needs deeper compliance calibration"
+    ],
+    "scores": {
+      "fit": 61,
+      "interview": 87,
+      "hiring": 84,
+      "risk": 12
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-098",
+    "name": "Stress Candidate 098",
+    "email": "stress-candidate-98@example.com",
+    "location": "Bengaluru",
+    "title": "Staff Platform Engineer",
+    "stage": "Rejected",
+    "avatarHue": "#14B8A6",
+    "skills": [
+      "React",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 72,
+      "interview": 94,
+      "hiring": 55,
+      "risk": 17
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-099",
+    "name": "Stress Candidate 099",
+    "email": "stress-candidate-99@example.com",
+    "location": "Toronto",
+    "title": "Principal Product Designer",
+    "stage": "Applied",
+    "avatarHue": "#22C55E",
+    "skills": [
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 83,
+      "interview": 61,
+      "hiring": 68,
+      "risk": 22
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "id": "stress-cand-100",
+    "name": "Stress Candidate 100",
+    "email": "stress-candidate-100@example.com",
+    "location": "London",
+    "title": "Recruiting Operations Lead",
+    "stage": "Screen",
+    "avatarHue": "#F59E0B",
+    "skills": [
+      "Python",
+      "distributed systems",
+      "evaluation",
+      "LangGraph",
+      "voice AI",
+      "Supabase"
+    ],
+    "highlights": [
+      "Delivered measurable AI workflow improvements",
+      "Built structured evaluation loops for high-stakes decisions",
+      "Communicated tradeoffs clearly with cross-functional teams"
+    ],
+    "risks": [
+      "Limited evidence for one required capability"
+    ],
+    "scores": {
+      "fit": 94,
+      "interview": 68,
+      "hiring": 81,
+      "risk": 27
+    },
+    "timeline": [
+      {
+        "label": "Resume parsed",
+        "date": "2026-06-01",
+        "status": "done"
+      },
+      {
+        "label": "JD match complete",
+        "date": "2026-06-02",
+        "status": "done"
+      },
+      {
+        "label": "Stress review",
+        "date": "2026-06-03",
+        "status": "active"
+      }
+    ]
+  }
+]

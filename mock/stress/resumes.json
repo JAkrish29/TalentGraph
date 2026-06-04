@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "stress-resume-stress-cand-001",
+    "candidateId": "stress-cand-001",
+    "fileName": "stress-cand-001.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-002",
+    "candidateId": "stress-cand-002",
+    "fileName": "stress-cand-002.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-003",
+    "candidateId": "stress-cand-003",
+    "fileName": "stress-cand-003.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-004",
+    "candidateId": "stress-cand-004",
+    "fileName": "stress-cand-004.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-005",
+    "candidateId": "stress-cand-005",
+    "fileName": "stress-cand-005.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-006",
+    "candidateId": "stress-cand-006",
+    "fileName": "stress-cand-006.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-007",
+    "candidateId": "stress-cand-007",
+    "fileName": "stress-cand-007.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-008",
+    "candidateId": "stress-cand-008",
+    "fileName": "stress-cand-008.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-009",
+    "candidateId": "stress-cand-009",
+    "fileName": "stress-cand-009.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-010",
+    "candidateId": "stress-cand-010",
+    "fileName": "stress-cand-010.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-011",
+    "candidateId": "stress-cand-011",
+    "fileName": "stress-cand-011.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-012",
+    "candidateId": "stress-cand-012",
+    "fileName": "stress-cand-012.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-013",
+    "candidateId": "stress-cand-013",
+    "fileName": "stress-cand-013.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-014",
+    "candidateId": "stress-cand-014",
+    "fileName": "stress-cand-014.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-015",
+    "candidateId": "stress-cand-015",
+    "fileName": "stress-cand-015.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-016",
+    "candidateId": "stress-cand-016",
+    "fileName": "stress-cand-016.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-017",
+    "candidateId": "stress-cand-017",
+    "fileName": "stress-cand-017.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-018",
+    "candidateId": "stress-cand-018",
+    "fileName": "stress-cand-018.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-019",
+    "candidateId": "stress-cand-019",
+    "fileName": "stress-cand-019.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-020",
+    "candidateId": "stress-cand-020",
+    "fileName": "stress-cand-020.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-021",
+    "candidateId": "stress-cand-021",
+    "fileName": "stress-cand-021.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-022",
+    "candidateId": "stress-cand-022",
+    "fileName": "stress-cand-022.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-023",
+    "candidateId": "stress-cand-023",
+    "fileName": "stress-cand-023.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-024",
+    "candidateId": "stress-cand-024",
+    "fileName": "stress-cand-024.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-025",
+    "candidateId": "stress-cand-025",
+    "fileName": "stress-cand-025.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-026",
+    "candidateId": "stress-cand-026",
+    "fileName": "stress-cand-026.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-027",
+    "candidateId": "stress-cand-027",
+    "fileName": "stress-cand-027.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-028",
+    "candidateId": "stress-cand-028",
+    "fileName": "stress-cand-028.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-029",
+    "candidateId": "stress-cand-029",
+    "fileName": "stress-cand-029.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-030",
+    "candidateId": "stress-cand-030",
+    "fileName": "stress-cand-030.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-031",
+    "candidateId": "stress-cand-031",
+    "fileName": "stress-cand-031.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-032",
+    "candidateId": "stress-cand-032",
+    "fileName": "stress-cand-032.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-033",
+    "candidateId": "stress-cand-033",
+    "fileName": "stress-cand-033.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-034",
+    "candidateId": "stress-cand-034",
+    "fileName": "stress-cand-034.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-035",
+    "candidateId": "stress-cand-035",
+    "fileName": "stress-cand-035.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-036",
+    "candidateId": "stress-cand-036",
+    "fileName": "stress-cand-036.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-037",
+    "candidateId": "stress-cand-037",
+    "fileName": "stress-cand-037.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-038",
+    "candidateId": "stress-cand-038",
+    "fileName": "stress-cand-038.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-039",
+    "candidateId": "stress-cand-039",
+    "fileName": "stress-cand-039.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-040",
+    "candidateId": "stress-cand-040",
+    "fileName": "stress-cand-040.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-041",
+    "candidateId": "stress-cand-041",
+    "fileName": "stress-cand-041.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-042",
+    "candidateId": "stress-cand-042",
+    "fileName": "stress-cand-042.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-043",
+    "candidateId": "stress-cand-043",
+    "fileName": "stress-cand-043.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-044",
+    "candidateId": "stress-cand-044",
+    "fileName": "stress-cand-044.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-045",
+    "candidateId": "stress-cand-045",
+    "fileName": "stress-cand-045.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-046",
+    "candidateId": "stress-cand-046",
+    "fileName": "stress-cand-046.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-047",
+    "candidateId": "stress-cand-047",
+    "fileName": "stress-cand-047.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-048",
+    "candidateId": "stress-cand-048",
+    "fileName": "stress-cand-048.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-049",
+    "candidateId": "stress-cand-049",
+    "fileName": "stress-cand-049.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-050",
+    "candidateId": "stress-cand-050",
+    "fileName": "stress-cand-050.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-051",
+    "candidateId": "stress-cand-051",
+    "fileName": "stress-cand-051.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-052",
+    "candidateId": "stress-cand-052",
+    "fileName": "stress-cand-052.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-053",
+    "candidateId": "stress-cand-053",
+    "fileName": "stress-cand-053.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-054",
+    "candidateId": "stress-cand-054",
+    "fileName": "stress-cand-054.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-055",
+    "candidateId": "stress-cand-055",
+    "fileName": "stress-cand-055.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-056",
+    "candidateId": "stress-cand-056",
+    "fileName": "stress-cand-056.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-057",
+    "candidateId": "stress-cand-057",
+    "fileName": "stress-cand-057.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-058",
+    "candidateId": "stress-cand-058",
+    "fileName": "stress-cand-058.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-059",
+    "candidateId": "stress-cand-059",
+    "fileName": "stress-cand-059.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-060",
+    "candidateId": "stress-cand-060",
+    "fileName": "stress-cand-060.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-061",
+    "candidateId": "stress-cand-061",
+    "fileName": "stress-cand-061.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-062",
+    "candidateId": "stress-cand-062",
+    "fileName": "stress-cand-062.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-063",
+    "candidateId": "stress-cand-063",
+    "fileName": "stress-cand-063.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-064",
+    "candidateId": "stress-cand-064",
+    "fileName": "stress-cand-064.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-065",
+    "candidateId": "stress-cand-065",
+    "fileName": "stress-cand-065.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-066",
+    "candidateId": "stress-cand-066",
+    "fileName": "stress-cand-066.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-067",
+    "candidateId": "stress-cand-067",
+    "fileName": "stress-cand-067.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-068",
+    "candidateId": "stress-cand-068",
+    "fileName": "stress-cand-068.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-069",
+    "candidateId": "stress-cand-069",
+    "fileName": "stress-cand-069.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-070",
+    "candidateId": "stress-cand-070",
+    "fileName": "stress-cand-070.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-071",
+    "candidateId": "stress-cand-071",
+    "fileName": "stress-cand-071.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-072",
+    "candidateId": "stress-cand-072",
+    "fileName": "stress-cand-072.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-073",
+    "candidateId": "stress-cand-073",
+    "fileName": "stress-cand-073.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-074",
+    "candidateId": "stress-cand-074",
+    "fileName": "stress-cand-074.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-075",
+    "candidateId": "stress-cand-075",
+    "fileName": "stress-cand-075.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-076",
+    "candidateId": "stress-cand-076",
+    "fileName": "stress-cand-076.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-077",
+    "candidateId": "stress-cand-077",
+    "fileName": "stress-cand-077.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-078",
+    "candidateId": "stress-cand-078",
+    "fileName": "stress-cand-078.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-079",
+    "candidateId": "stress-cand-079",
+    "fileName": "stress-cand-079.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-080",
+    "candidateId": "stress-cand-080",
+    "fileName": "stress-cand-080.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-081",
+    "candidateId": "stress-cand-081",
+    "fileName": "stress-cand-081.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-082",
+    "candidateId": "stress-cand-082",
+    "fileName": "stress-cand-082.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-083",
+    "candidateId": "stress-cand-083",
+    "fileName": "stress-cand-083.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-084",
+    "candidateId": "stress-cand-084",
+    "fileName": "stress-cand-084.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-085",
+    "candidateId": "stress-cand-085",
+    "fileName": "stress-cand-085.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-086",
+    "candidateId": "stress-cand-086",
+    "fileName": "stress-cand-086.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-087",
+    "candidateId": "stress-cand-087",
+    "fileName": "stress-cand-087.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "LangGraph",
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-088",
+    "candidateId": "stress-cand-088",
+    "fileName": "stress-cand-088.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "voice AI",
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-089",
+    "candidateId": "stress-cand-089",
+    "fileName": "stress-cand-089.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "Supabase",
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-090",
+    "candidateId": "stress-cand-090",
+    "fileName": "stress-cand-090.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "retrieval",
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-091",
+    "candidateId": "stress-cand-091",
+    "fileName": "stress-cand-091.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "observability",
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-092",
+    "candidateId": "stress-cand-092",
+    "fileName": "stress-cand-092.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "accessibility",
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-093",
+    "candidateId": "stress-cand-093",
+    "fileName": "stress-cand-093.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "systems design",
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-094",
+    "candidateId": "stress-cand-094",
+    "fileName": "stress-cand-094.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "analytics",
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-095",
+    "candidateId": "stress-cand-095",
+    "fileName": "stress-cand-095.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "security",
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-096",
+    "candidateId": "stress-cand-096",
+    "fileName": "stress-cand-096.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "data modeling",
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-097",
+    "candidateId": "stress-cand-097",
+    "fileName": "stress-cand-097.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "TypeScript",
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-098",
+    "candidateId": "stress-cand-098",
+    "fileName": "stress-cand-098.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "React",
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-099",
+    "candidateId": "stress-cand-099",
+    "fileName": "stress-cand-099.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "LLM orchestration",
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  },
+  {
+    "id": "stress-resume-stress-cand-100",
+    "candidateId": "stress-cand-100",
+    "fileName": "stress-cand-100.pdf",
+    "profile": {
+      "education": [
+        "B.S. Computer Science",
+        "AI systems coursework"
+      ],
+      "experience": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ],
+      "projects": [
+        "Agent workflow simulator",
+        "Hiring analytics workbench"
+      ],
+      "certifications": [
+        "Responsible AI Foundations"
+      ],
+      "skills": [
+        "Python",
+        "distributed systems",
+        "evaluation",
+        "LangGraph",
+        "voice AI",
+        "Supabase"
+      ],
+      "achievements": [
+        "Delivered measurable AI workflow improvements",
+        "Built structured evaluation loops for high-stakes decisions",
+        "Communicated tradeoffs clearly with cross-functional teams"
+      ]
+    }
+  }
+]

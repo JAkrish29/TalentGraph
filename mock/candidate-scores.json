@@ -1,0 +1,352 @@
+[
+  {
+    "candidateId": "cand-01",
+    "fit": 62,
+    "interview": 58,
+    "hiring": 60,
+    "risk": 18
+  },
+  {
+    "candidateId": "cand-02",
+    "fit": 69,
+    "interview": 66,
+    "hiring": 68,
+    "risk": 19
+  },
+  {
+    "candidateId": "cand-03",
+    "fit": 76,
+    "interview": 74,
+    "hiring": 76,
+    "risk": 20
+  },
+  {
+    "candidateId": "cand-04",
+    "fit": 83,
+    "interview": 82,
+    "hiring": 84,
+    "risk": 21
+  },
+  {
+    "candidateId": "cand-05",
+    "fit": 90,
+    "interview": 90,
+    "hiring": 92,
+    "risk": 22
+  },
+  {
+    "candidateId": "cand-06",
+    "fit": 66,
+    "interview": 67,
+    "hiring": 69,
+    "risk": 23
+  },
+  {
+    "candidateId": "cand-07",
+    "fit": 73,
+    "interview": 75,
+    "hiring": 71,
+    "risk": 24
+  },
+  {
+    "candidateId": "cand-08",
+    "fit": 80,
+    "interview": 83,
+    "hiring": 79,
+    "risk": 25
+  },
+  {
+    "candidateId": "cand-09",
+    "fit": 87,
+    "interview": 83,
+    "hiring": 87,
+    "risk": 26
+  },
+  {
+    "candidateId": "cand-10",
+    "fit": 63,
+    "interview": 60,
+    "hiring": 64,
+    "risk": 27
+  },
+  {
+    "candidateId": "cand-11",
+    "fit": 70,
+    "interview": 68,
+    "hiring": 72,
+    "risk": 28
+  },
+  {
+    "candidateId": "cand-12",
+    "fit": 77,
+    "interview": 76,
+    "hiring": 80,
+    "risk": 29
+  },
+  {
+    "candidateId": "cand-13",
+    "fit": 84,
+    "interview": 84,
+    "hiring": 82,
+    "risk": 30
+  },
+  {
+    "candidateId": "cand-14",
+    "fit": 91,
+    "interview": 92,
+    "hiring": 90,
+    "risk": 31
+  },
+  {
+    "candidateId": "cand-15",
+    "fit": 67,
+    "interview": 69,
+    "hiring": 67,
+    "risk": 32
+  },
+  {
+    "candidateId": "cand-16",
+    "fit": 74,
+    "interview": 77,
+    "hiring": 75,
+    "risk": 33
+  },
+  {
+    "candidateId": "cand-17",
+    "fit": 81,
+    "interview": 77,
+    "hiring": 83,
+    "risk": 34
+  },
+  {
+    "candidateId": "cand-18",
+    "fit": 88,
+    "interview": 85,
+    "hiring": 91,
+    "risk": 35
+  },
+  {
+    "candidateId": "cand-19",
+    "fit": 64,
+    "interview": 62,
+    "hiring": 62,
+    "risk": 36
+  },
+  {
+    "candidateId": "cand-20",
+    "fit": 71,
+    "interview": 70,
+    "hiring": 70,
+    "risk": 37
+  },
+  {
+    "candidateId": "cand-21",
+    "fit": 78,
+    "interview": 78,
+    "hiring": 78,
+    "risk": 38
+  },
+  {
+    "candidateId": "cand-22",
+    "fit": 85,
+    "interview": 86,
+    "hiring": 86,
+    "risk": 39
+  },
+  {
+    "candidateId": "cand-23",
+    "fit": 92,
+    "interview": 94,
+    "hiring": 94,
+    "risk": 40
+  },
+  {
+    "candidateId": "cand-24",
+    "fit": 68,
+    "interview": 71,
+    "hiring": 71,
+    "risk": 41
+  },
+  {
+    "candidateId": "cand-25",
+    "fit": 75,
+    "interview": 71,
+    "hiring": 73,
+    "risk": 42
+  },
+  {
+    "candidateId": "cand-26",
+    "fit": 82,
+    "interview": 79,
+    "hiring": 81,
+    "risk": 43
+  },
+  {
+    "candidateId": "cand-27",
+    "fit": 89,
+    "interview": 87,
+    "hiring": 89,
+    "risk": 44
+  },
+  {
+    "candidateId": "cand-28",
+    "fit": 65,
+    "interview": 64,
+    "hiring": 66,
+    "risk": 45
+  },
+  {
+    "candidateId": "cand-29",
+    "fit": 72,
+    "interview": 72,
+    "hiring": 74,
+    "risk": 46
+  },
+  {
+    "candidateId": "cand-30",
+    "fit": 79,
+    "interview": 80,
+    "hiring": 82,
+    "risk": 47
+  },
+  {
+    "candidateId": "cand-31",
+    "fit": 86,
+    "interview": 88,
+    "hiring": 84,
+    "risk": 48
+  },
+  {
+    "candidateId": "cand-32",
+    "fit": 62,
+    "interview": 65,
+    "hiring": 61,
+    "risk": 49
+  },
+  {
+    "candidateId": "cand-33",
+    "fit": 69,
+    "interview": 65,
+    "hiring": 69,
+    "risk": 18
+  },
+  {
+    "candidateId": "cand-34",
+    "fit": 76,
+    "interview": 73,
+    "hiring": 77,
+    "risk": 19
+  },
+  {
+    "candidateId": "cand-35",
+    "fit": 83,
+    "interview": 81,
+    "hiring": 85,
+    "risk": 20
+  },
+  {
+    "candidateId": "cand-36",
+    "fit": 90,
+    "interview": 89,
+    "hiring": 93,
+    "risk": 21
+  },
+  {
+    "candidateId": "cand-37",
+    "fit": 66,
+    "interview": 66,
+    "hiring": 64,
+    "risk": 22
+  },
+  {
+    "candidateId": "cand-38",
+    "fit": 73,
+    "interview": 74,
+    "hiring": 72,
+    "risk": 23
+  },
+  {
+    "candidateId": "cand-39",
+    "fit": 80,
+    "interview": 82,
+    "hiring": 80,
+    "risk": 24
+  },
+  {
+    "candidateId": "cand-40",
+    "fit": 87,
+    "interview": 90,
+    "hiring": 88,
+    "risk": 25
+  },
+  {
+    "candidateId": "cand-41",
+    "fit": 63,
+    "interview": 59,
+    "hiring": 65,
+    "risk": 26
+  },
+  {
+    "candidateId": "cand-42",
+    "fit": 70,
+    "interview": 67,
+    "hiring": 73,
+    "risk": 27
+  },
+  {
+    "candidateId": "cand-43",
+    "fit": 77,
+    "interview": 75,
+    "hiring": 75,
+    "risk": 28
+  },
+  {
+    "candidateId": "cand-44",
+    "fit": 84,
+    "interview": 83,
+    "hiring": 83,
+    "risk": 29
+  },
+  {
+    "candidateId": "cand-45",
+    "fit": 91,
+    "interview": 91,
+    "hiring": 91,
+    "risk": 30
+  },
+  {
+    "candidateId": "cand-46",
+    "fit": 67,
+    "interview": 68,
+    "hiring": 68,
+    "risk": 31
+  },
+  {
+    "candidateId": "cand-47",
+    "fit": 74,
+    "interview": 76,
+    "hiring": 76,
+    "risk": 32
+  },
+  {
+    "candidateId": "cand-48",
+    "fit": 81,
+    "interview": 84,
+    "hiring": 84,
+    "risk": 33
+  },
+  {
+    "candidateId": "cand-49",
+    "fit": 88,
+    "interview": 84,
+    "hiring": 86,
+    "risk": 34
+  },
+  {
+    "candidateId": "cand-50",
+    "fit": 64,
+    "interview": 61,
+    "hiring": 63,
+    "risk": 35
+  }
+]

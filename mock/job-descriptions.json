@@ -1,0 +1,217 @@
+[
+  {
+    "id": "job-01",
+    "title": "Staff AI Platform Engineer",
+    "department": "AI Infrastructure",
+    "level": "Staff",
+    "location": "San Francisco / Remote",
+    "requiredSkills": [
+      "TypeScript",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "niceToHaveSkills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "description": "Own agentic workflow systems that help recruiters evaluate candidates with traceable evidence."
+  },
+  {
+    "id": "job-02",
+    "title": "Principal Product Designer, Hiring Intelligence",
+    "department": "Product Design",
+    "level": "Principal",
+    "location": "New York / Remote",
+    "requiredSkills": [
+      "systems design",
+      "research",
+      "prototyping",
+      "design systems",
+      "analytics"
+    ],
+    "niceToHaveSkills": [
+      "AI UX",
+      "enterprise software",
+      "motion design",
+      "accessibility"
+    ],
+    "description": "Design premium recruiter-first intelligence workflows for executive hiring teams."
+  },
+  {
+    "id": "job-03",
+    "title": "Staff AI Platform Engineer",
+    "department": "AI Infrastructure",
+    "level": "Staff",
+    "location": "San Francisco / Remote",
+    "requiredSkills": [
+      "TypeScript",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "niceToHaveSkills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "description": "Own agentic workflow systems that help recruiters evaluate candidates with traceable evidence."
+  },
+  {
+    "id": "job-04",
+    "title": "Principal Product Designer, Hiring Intelligence",
+    "department": "Product Design",
+    "level": "Principal",
+    "location": "New York / Remote",
+    "requiredSkills": [
+      "systems design",
+      "research",
+      "prototyping",
+      "design systems",
+      "analytics"
+    ],
+    "niceToHaveSkills": [
+      "AI UX",
+      "enterprise software",
+      "motion design",
+      "accessibility"
+    ],
+    "description": "Design premium recruiter-first intelligence workflows for executive hiring teams."
+  },
+  {
+    "id": "job-05",
+    "title": "Staff AI Platform Engineer",
+    "department": "AI Infrastructure",
+    "level": "Staff",
+    "location": "San Francisco / Remote",
+    "requiredSkills": [
+      "TypeScript",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "niceToHaveSkills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "description": "Own agentic workflow systems that help recruiters evaluate candidates with traceable evidence."
+  },
+  {
+    "id": "job-06",
+    "title": "Principal Product Designer, Hiring Intelligence",
+    "department": "Product Design",
+    "level": "Principal",
+    "location": "New York / Remote",
+    "requiredSkills": [
+      "systems design",
+      "research",
+      "prototyping",
+      "design systems",
+      "analytics"
+    ],
+    "niceToHaveSkills": [
+      "AI UX",
+      "enterprise software",
+      "motion design",
+      "accessibility"
+    ],
+    "description": "Design premium recruiter-first intelligence workflows for executive hiring teams."
+  },
+  {
+    "id": "job-07",
+    "title": "Staff AI Platform Engineer",
+    "department": "AI Infrastructure",
+    "level": "Staff",
+    "location": "San Francisco / Remote",
+    "requiredSkills": [
+      "TypeScript",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "niceToHaveSkills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "description": "Own agentic workflow systems that help recruiters evaluate candidates with traceable evidence."
+  },
+  {
+    "id": "job-08",
+    "title": "Principal Product Designer, Hiring Intelligence",
+    "department": "Product Design",
+    "level": "Principal",
+    "location": "New York / Remote",
+    "requiredSkills": [
+      "systems design",
+      "research",
+      "prototyping",
+      "design systems",
+      "analytics"
+    ],
+    "niceToHaveSkills": [
+      "AI UX",
+      "enterprise software",
+      "motion design",
+      "accessibility"
+    ],
+    "description": "Design premium recruiter-first intelligence workflows for executive hiring teams."
+  },
+  {
+    "id": "job-09",
+    "title": "Staff AI Platform Engineer",
+    "department": "AI Infrastructure",
+    "level": "Staff",
+    "location": "San Francisco / Remote",
+    "requiredSkills": [
+      "TypeScript",
+      "LLM orchestration",
+      "Python",
+      "distributed systems",
+      "evaluation"
+    ],
+    "niceToHaveSkills": [
+      "LangGraph",
+      "voice AI",
+      "Supabase",
+      "retrieval",
+      "observability"
+    ],
+    "description": "Own agentic workflow systems that help recruiters evaluate candidates with traceable evidence."
+  },
+  {
+    "id": "job-10",
+    "title": "Principal Product Designer, Hiring Intelligence",
+    "department": "Product Design",
+    "level": "Principal",
+    "location": "New York / Remote",
+    "requiredSkills": [
+      "systems design",
+      "research",
+      "prototyping",
+      "design systems",
+      "analytics"
+    ],
+    "niceToHaveSkills": [
+      "AI UX",
+      "enterprise software",
+      "motion design",
+      "accessibility"
+    ],
+    "description": "Design premium recruiter-first intelligence workflows for executive hiring teams."
+  }
+]
