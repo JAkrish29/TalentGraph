@@ -1,0 +1,728 @@
+{
+  "certified": false,
+  "scores": [
+    [
+      "Application Crawl",
+      100
+    ],
+    [
+      "Button Audit",
+      100
+    ],
+    [
+      "User Journey",
+      100
+    ],
+    [
+      "Agent War-Game",
+      100
+    ],
+    [
+      "API Verification",
+      100
+    ],
+    [
+      "Security War-Game",
+      100
+    ],
+    [
+      "Database Integrity",
+      95
+    ],
+    [
+      "Performance War-Game",
+      95
+    ]
+  ],
+  "checks": [
+    {
+      "area": "Application Crawl",
+      "name": "Home workbench",
+      "status": "PASS",
+      "evidence": "/ returned 200; 3 buttons; 20 links"
+    },
+    {
+      "area": "Application Crawl",
+      "name": "Talent Pipeline",
+      "status": "PASS",
+      "evidence": "/pipeline returned 200; 1 buttons; 52 links"
+    },
+    {
+      "area": "Application Crawl",
+      "name": "Candidate Workspace",
+      "status": "PASS",
+      "evidence": "/candidate/cand-01 returned 200; 4 buttons; 7 links"
+    },
+    {
+      "area": "Application Crawl",
+      "name": "Candidate Workspace Deep Link",
+      "status": "PASS",
+      "evidence": "/candidate/cand-34 returned 200; 4 buttons; 7 links"
+    },
+    {
+      "area": "Application Crawl",
+      "name": "Interview Studio",
+      "status": "PASS",
+      "evidence": "/interview returned 200; 2 buttons; 7 links"
+    },
+    {
+      "area": "Application Crawl",
+      "name": "Hiring Intelligence",
+      "status": "PASS",
+      "evidence": "/intelligence returned 200; 1 buttons; 7 links"
+    },
+    {
+      "area": "Application Crawl",
+      "name": "Reports",
+      "status": "PASS",
+      "evidence": "/reports returned 200; 13 buttons; 7 links"
+    },
+    {
+      "area": "Application Crawl",
+      "name": "Settings",
+      "status": "PASS",
+      "evidence": "/settings returned 200; 5 buttons; 7 links"
+    },
+    {
+      "area": "Button Audit",
+      "name": "/ :: Command Ctrl K",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/ :: Select PDF or DOCX resume Mock parser simulates upload, progress, and structured extraction.",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/pipeline :: Command Ctrl K",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/candidate/cand-01 :: Command Ctrl K",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/candidate/cand-01 :: Request follow-up",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/candidate/cand-01 :: Approve review",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/candidate/cand-01 :: Resume packet.pdf",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/candidate/cand-34 :: Command Ctrl K",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/candidate/cand-34 :: Request follow-up",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/candidate/cand-34 :: Approve review",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/candidate/cand-34 :: Resume packet.pdf",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/interview :: Command Ctrl K",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/interview :: Generate follow-up question",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/intelligence :: Command Ctrl K",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/reports :: Command Ctrl K",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/reports :: Export",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/reports :: Export",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/reports :: Export",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/reports :: Export",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/reports :: Export",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/reports :: Export",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/reports :: Export",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/reports :: Export",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/reports :: Export",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/reports :: Export",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/reports :: Export",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/settings :: Command Ctrl K",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/settings :: Review",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/settings :: Review",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/settings :: Review",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "Button Audit",
+      "name": "/settings :: Review",
+      "status": "PASS",
+      "evidence": "Click produced observable UI state change."
+    },
+    {
+      "area": "User Journey",
+      "name": "Software Engineer",
+      "status": "PASS",
+      "evidence": "Journey completed in 776ms; recommendation=Maybe; screenshot=C:\\Users\\Jyothir Aditya\\Desktop\\DEV\\Bolna Projects\\public\\screenshots\\war-game\\journey-software-engineer.png"
+    },
+    {
+      "area": "User Journey",
+      "name": "AI Engineer",
+      "status": "PASS",
+      "evidence": "Journey completed in 847ms; recommendation=Maybe; screenshot=C:\\Users\\Jyothir Aditya\\Desktop\\DEV\\Bolna Projects\\public\\screenshots\\war-game\\journey-ai-engineer.png"
+    },
+    {
+      "area": "User Journey",
+      "name": "Product Manager",
+      "status": "PASS",
+      "evidence": "Journey completed in 770ms; recommendation=Hire; screenshot=C:\\Users\\Jyothir Aditya\\Desktop\\DEV\\Bolna Projects\\public\\screenshots\\war-game\\journey-product-manager.png"
+    },
+    {
+      "area": "User Journey",
+      "name": "Business Analyst",
+      "status": "PASS",
+      "evidence": "Journey completed in 833ms; recommendation=Hire; screenshot=C:\\Users\\Jyothir Aditya\\Desktop\\DEV\\Bolna Projects\\public\\screenshots\\war-game\\journey-business-analyst.png"
+    },
+    {
+      "area": "User Journey",
+      "name": "Sales Manager",
+      "status": "PASS",
+      "evidence": "Journey completed in 779ms; recommendation=Hire; screenshot=C:\\Users\\Jyothir Aditya\\Desktop\\DEV\\Bolna Projects\\public\\screenshots\\war-game\\journey-sales-manager.png"
+    },
+    {
+      "area": "Agent War-Game",
+      "name": "Strong Candidate",
+      "status": "PASS",
+      "evidence": "match=75; recommendation=Hire; evidence=4"
+    },
+    {
+      "area": "Agent War-Game",
+      "name": "Weak Candidate",
+      "status": "PASS",
+      "evidence": "match=8; recommendation=Reject; evidence=4"
+    },
+    {
+      "area": "Agent War-Game",
+      "name": "Borderline Candidate",
+      "status": "PASS",
+      "evidence": "match=64; recommendation=Maybe; evidence=4"
+    },
+    {
+      "area": "Agent War-Game",
+      "name": "Empty Resume",
+      "status": "PASS",
+      "evidence": "match=53; recommendation=Maybe; evidence=4"
+    },
+    {
+      "area": "Agent War-Game",
+      "name": "Huge Resume",
+      "status": "PASS",
+      "evidence": "match=76; recommendation=Hire; evidence=4"
+    },
+    {
+      "area": "Agent War-Game",
+      "name": "Multilingual Resume",
+      "status": "PASS",
+      "evidence": "match=75; recommendation=Hire; evidence=4"
+    },
+    {
+      "area": "API Verification",
+      "name": "GET /api/reports",
+      "status": "PASS",
+      "evidence": "status=200; latency=76.16ms"
+    },
+    {
+      "area": "API Verification",
+      "name": "POST /api/workflow/run valid",
+      "status": "PASS",
+      "evidence": "status=200; latency=44.99ms"
+    },
+    {
+      "area": "API Verification",
+      "name": "POST /api/workflow/run invalid",
+      "status": "PASS",
+      "evidence": "status=400; latency=17.2ms"
+    },
+    {
+      "area": "Security War-Game",
+      "name": "XSS candidate id",
+      "status": "PASS",
+      "evidence": "status=404"
+    },
+    {
+      "area": "Security War-Game",
+      "name": "Unknown candidate",
+      "status": "PASS",
+      "evidence": "status=404"
+    },
+    {
+      "area": "Security War-Game",
+      "name": "Malformed API JSON",
+      "status": "PASS",
+      "evidence": "status=400"
+    },
+    {
+      "area": "Security War-Game",
+      "name": "Security headers",
+      "status": "PASS",
+      "evidence": "csp=true; frame=DENY"
+    },
+    {
+      "area": "Database Integrity",
+      "name": "create table candidates",
+      "status": "PASS",
+      "evidence": "Schema evidence found."
+    },
+    {
+      "area": "Database Integrity",
+      "name": "references candidates",
+      "status": "PASS",
+      "evidence": "Schema evidence found."
+    },
+    {
+      "area": "Database Integrity",
+      "name": "enable row level security",
+      "status": "PASS",
+      "evidence": "Schema evidence found."
+    },
+    {
+      "area": "Database Integrity",
+      "name": "create index",
+      "status": "PASS",
+      "evidence": "Schema evidence found."
+    },
+    {
+      "area": "Database Integrity",
+      "name": "check (value between 0 and 100)",
+      "status": "PASS",
+      "evidence": "Schema evidence found."
+    },
+    {
+      "area": "Database Integrity",
+      "name": "Runtime CRUD persistence",
+      "status": "WARN",
+      "evidence": "No live Supabase connection configured; validated schema only, not live database CRUD."
+    },
+    {
+      "area": "Performance War-Game",
+      "name": "Page /",
+      "status": "PASS",
+      "evidence": "888.95ms"
+    },
+    {
+      "area": "Performance War-Game",
+      "name": "Page /pipeline",
+      "status": "PASS",
+      "evidence": "756.13ms"
+    },
+    {
+      "area": "Performance War-Game",
+      "name": "Page /candidate/cand-01",
+      "status": "PASS",
+      "evidence": "712.1ms"
+    },
+    {
+      "area": "Performance War-Game",
+      "name": "Page /candidate/cand-34",
+      "status": "PASS",
+      "evidence": "812.61ms"
+    },
+    {
+      "area": "Performance War-Game",
+      "name": "Page /interview",
+      "status": "PASS",
+      "evidence": "705.79ms"
+    },
+    {
+      "area": "Performance War-Game",
+      "name": "Page /intelligence",
+      "status": "PASS",
+      "evidence": "917.25ms"
+    },
+    {
+      "area": "Performance War-Game",
+      "name": "Page /reports",
+      "status": "PASS",
+      "evidence": "707.02ms"
+    },
+    {
+      "area": "Performance War-Game",
+      "name": "Page /settings",
+      "status": "PASS",
+      "evidence": "709.91ms"
+    },
+    {
+      "area": "Performance War-Game",
+      "name": "100 candidate workflow simulation",
+      "status": "PASS",
+      "evidence": "sample=100; failures=0; elapsed=55ms; extrapolated"
+    },
+    {
+      "area": "Performance War-Game",
+      "name": "1000 candidate workflow simulation",
+      "status": "WARN",
+      "evidence": "sample=250; failures=0; elapsed=48ms; extrapolated"
+    },
+    {
+      "area": "Performance War-Game",
+      "name": "10000 candidate workflow simulation",
+      "status": "WARN",
+      "evidence": "sample=250; failures=0; elapsed=37ms; extrapolated"
+    }
+  ],
+  "maps": [
+    {
+      "url": "http://127.0.0.1:3001/",
+      "title": "HireMind AI",
+      "buttons": [
+        "CommandCtrl K",
+        "",
+        "Select PDF or DOCX resumeMock parser simulates upload, progress, and structured extraction."
+      ],
+      "links": [
+        "HMHireMind AIRecruiting operations workspace",
+        "Talent Pipeline",
+        "Candidate Workspace",
+        "AI Interview Studio",
+        "Hiring Intelligence",
+        "Reports",
+        "Settings",
+        "Open pipeline",
+        "Maya RamanSenior ML EngineerSan FranciscoApplied62% fit",
+        "Ethan BrooksAI Product DesignerNew YorkScreen69% fit",
+        "Aisha ChenRecruiting Ops LeadLondonInterview76% fit",
+        "Noah PatelPlatform EngineerBengaluruPanel83% fit",
+        "Sofia AlvarezSenior ML EngineerTorontoOffer90% fit",
+        "Liam O'ConnorAI Product DesignerSan FranciscoApplied66% fit",
+        "Priya ShahRecruiting Ops LeadNew YorkScreen73% fit",
+        "Daniel KimPlatform EngineerLondonInterview80% fit",
+        "Amara OkaforSenior ML EngineerBengaluruPanel87% fit",
+        "Lucas MoreauAI Product DesignerTorontoOffer63% fit",
+        "Maya RamanRecruiting Ops LeadSan FranciscoApplied70% fit",
+        "Ethan BrooksPlatform EngineerNew YorkScreen77% fit"
+      ],
+      "screenshots": [
+        "C:\\Users\\Jyothir Aditya\\Desktop\\DEV\\Bolna Projects\\public\\screenshots\\war-game\\home-workbench.png"
+      ],
+      "consoleErrors": []
+    },
+    {
+      "url": "http://127.0.0.1:3001/pipeline",
+      "title": "HireMind AI",
+      "buttons": [
+        "CommandCtrl K"
+      ],
+      "links": [
+        "HMHireMind AIRecruiting operations workspace",
+        "Talent Pipeline",
+        "Candidate Workspace",
+        "AI Interview Studio",
+        "Hiring Intelligence",
+        "Reports",
+        "Settings",
+        "Applied10",
+        "Screen10",
+        "Interview10",
+        "Panel10",
+        "Offer10",
+        "Maya RamanSenior ML EngineerSan FranciscoApplied62% fit",
+        "Liam O'ConnorAI Product DesignerSan FranciscoApplied66% fit",
+        "Maya RamanRecruiting Ops LeadSan FranciscoApplied70% fit",
+        "Liam O'ConnorPlatform EngineerSan FranciscoApplied74% fit",
+        "Maya RamanSenior ML EngineerSan FranciscoApplied78% fit",
+        "Liam O'ConnorAI Product DesignerSan FranciscoApplied82% fit",
+        "Maya RamanRecruiting Ops LeadSan FranciscoApplied86% fit",
+        "Liam O'ConnorPlatform EngineerSan FranciscoApplied90% fit",
+        "Ethan BrooksAI Product DesignerNew YorkScreen69% fit",
+        "Priya ShahRecruiting Ops LeadNew YorkScreen73% fit",
+        "Ethan BrooksPlatform EngineerNew YorkScreen77% fit",
+        "Priya ShahSenior ML EngineerNew YorkScreen81% fit",
+        "Ethan BrooksAI Product DesignerNew YorkScreen85% fit",
+        "Priya ShahRecruiting Ops LeadNew YorkScreen89% fit",
+        "Ethan BrooksPlatform EngineerNew YorkScreen62% fit",
+        "Priya ShahSenior ML EngineerNew YorkScreen66% fit",
+        "Aisha ChenRecruiting Ops LeadLondonInterview76% fit",
+        "Daniel KimPlatform EngineerLondonInterview80% fit",
+        "Aisha ChenSenior ML EngineerLondonInterview84% fit",
+        "Daniel KimAI Product DesignerLondonInterview88% fit",
+        "Aisha ChenRecruiting Ops LeadLondonInterview92% fit",
+        "Daniel KimPlatform EngineerLondonInterview65% fit",
+        "Aisha ChenSenior ML EngineerLondonInterview69% fit",
+        "Daniel KimAI Product DesignerLondonInterview73% fit",
+        "Noah PatelPlatform EngineerBengaluruPanel83% fit",
+        "Amara OkaforSenior ML EngineerBengaluruPanel87% fit",
+        "Noah PatelAI Product DesignerBengaluruPanel91% fit",
+        "Amara OkaforRecruiting Ops LeadBengaluruPanel64% fit",
+        "Noah PatelPlatform EngineerBengaluruPanel68% fit",
+        "Amara OkaforSenior ML EngineerBengaluruPanel72% fit",
+        "Noah PatelAI Product DesignerBengaluruPanel76% fit",
+        "Amara OkaforRecruiting Ops LeadBengaluruPanel80% fit",
+        "Sofia AlvarezSenior ML EngineerTorontoOffer90% fit",
+        "Lucas MoreauAI Product DesignerTorontoOffer63% fit",
+        "Sofia AlvarezRecruiting Ops LeadTorontoOffer67% fit",
+        "Lucas MoreauPlatform EngineerTorontoOffer71% fit",
+        "Sofia AlvarezSenior ML EngineerTorontoOffer75% fit",
+        "Lucas MoreauAI Product DesignerTorontoOffer79% fit",
+        "Sofia AlvarezRecruiting Ops LeadTorontoOffer83% fit",
+        "Lucas MoreauPlatform EngineerTorontoOffer87% fit"
+      ],
+      "screenshots": [
+        "C:\\Users\\Jyothir Aditya\\Desktop\\DEV\\Bolna Projects\\public\\screenshots\\war-game\\talent-pipeline.png"
+      ],
+      "consoleErrors": []
+    },
+    {
+      "url": "http://127.0.0.1:3001/candidate/cand-01",
+      "title": "HireMind AI",
+      "buttons": [
+        "CommandCtrl K",
+        "Request follow-up",
+        "Approve review",
+        "Resume packet.pdf"
+      ],
+      "links": [
+        "HMHireMind AIRecruiting operations workspace",
+        "Talent Pipeline",
+        "Candidate Workspace",
+        "AI Interview Studio",
+        "Hiring Intelligence",
+        "Reports",
+        "Settings"
+      ],
+      "screenshots": [
+        "C:\\Users\\Jyothir Aditya\\Desktop\\DEV\\Bolna Projects\\public\\screenshots\\war-game\\candidate-workspace.png"
+      ],
+      "consoleErrors": []
+    },
+    {
+      "url": "http://127.0.0.1:3001/candidate/cand-34",
+      "title": "HireMind AI",
+      "buttons": [
+        "CommandCtrl K",
+        "Request follow-up",
+        "Approve review",
+        "Resume packet.pdf"
+      ],
+      "links": [
+        "HMHireMind AIRecruiting operations workspace",
+        "Talent Pipeline",
+        "Candidate Workspace",
+        "AI Interview Studio",
+        "Hiring Intelligence",
+        "Reports",
+        "Settings"
+      ],
+      "screenshots": [
+        "C:\\Users\\Jyothir Aditya\\Desktop\\DEV\\Bolna Projects\\public\\screenshots\\war-game\\candidate-workspace-deep-link.png"
+      ],
+      "consoleErrors": []
+    },
+    {
+      "url": "http://127.0.0.1:3001/interview",
+      "title": "HireMind AI",
+      "buttons": [
+        "CommandCtrl K",
+        "Generate follow-up question"
+      ],
+      "links": [
+        "HMHireMind AIRecruiting operations workspace",
+        "Talent Pipeline",
+        "Candidate Workspace",
+        "AI Interview Studio",
+        "Hiring Intelligence",
+        "Reports",
+        "Settings"
+      ],
+      "screenshots": [
+        "C:\\Users\\Jyothir Aditya\\Desktop\\DEV\\Bolna Projects\\public\\screenshots\\war-game\\interview-studio.png"
+      ],
+      "consoleErrors": []
+    },
+    {
+      "url": "http://127.0.0.1:3001/intelligence",
+      "title": "HireMind AI",
+      "buttons": [
+        "CommandCtrl K"
+      ],
+      "links": [
+        "HMHireMind AIRecruiting operations workspace",
+        "Talent Pipeline",
+        "Candidate Workspace",
+        "AI Interview Studio",
+        "Hiring Intelligence",
+        "Reports",
+        "Settings"
+      ],
+      "screenshots": [
+        "C:\\Users\\Jyothir Aditya\\Desktop\\DEV\\Bolna Projects\\public\\screenshots\\war-game\\hiring-intelligence.png"
+      ],
+      "consoleErrors": []
+    },
+    {
+      "url": "http://127.0.0.1:3001/reports",
+      "title": "HireMind AI",
+      "buttons": [
+        "CommandCtrl K",
+        "Export",
+        "Export",
+        "Export",
+        "Export",
+        "Export",
+        "Export",
+        "Export",
+        "Export",
+        "Export",
+        "Export",
+        "Export",
+        "Export"
+      ],
+      "links": [
+        "HMHireMind AIRecruiting operations workspace",
+        "Talent Pipeline",
+        "Candidate Workspace",
+        "AI Interview Studio",
+        "Hiring Intelligence",
+        "Reports",
+        "Settings"
+      ],
+      "screenshots": [
+        "C:\\Users\\Jyothir Aditya\\Desktop\\DEV\\Bolna Projects\\public\\screenshots\\war-game\\reports.png"
+      ],
+      "consoleErrors": []
+    },
+    {
+      "url": "http://127.0.0.1:3001/settings",
+      "title": "HireMind AI",
+      "buttons": [
+        "CommandCtrl K",
+        "Review",
+        "Review",
+        "Review",
+        "Review"
+      ],
+      "links": [
+        "HMHireMind AIRecruiting operations workspace",
+        "Talent Pipeline",
+        "Candidate Workspace",
+        "AI Interview Studio",
+        "Hiring Intelligence",
+        "Reports",
+        "Settings"
+      ],
+      "screenshots": [
+        "C:\\Users\\Jyothir Aditya\\Desktop\\DEV\\Bolna Projects\\public\\screenshots\\war-game\\settings.png"
+      ],
+      "consoleErrors": []
+    }
+  ]
+}

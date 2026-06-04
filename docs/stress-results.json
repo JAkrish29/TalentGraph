@@ -1,0 +1,184 @@
+{
+  "generatedAt": "2026-06-03T14:35:42.993Z",
+  "data": {
+    "resumes": 100,
+    "jobs": 20,
+    "interviewResponses": 500,
+    "cachedRecommendations": 100
+  },
+  "results": [
+    {
+      "name": "Resume parsing tests",
+      "operations": 100,
+      "failures": 0,
+      "durationMs": 2.21,
+      "minMs": 0,
+      "p50Ms": 0,
+      "p95Ms": 0.04,
+      "p99Ms": 0.92,
+      "maxMs": 0.92,
+      "opsPerSecond": 45179.36,
+      "reliability": 100
+    },
+    {
+      "name": "JD matching tests",
+      "operations": 2000,
+      "failures": 0,
+      "durationMs": 36.25,
+      "minMs": 0,
+      "p50Ms": 0.01,
+      "p95Ms": 0.03,
+      "p99Ms": 0.07,
+      "maxMs": 2.31,
+      "opsPerSecond": 55168.3,
+      "reliability": 100
+    },
+    {
+      "name": "Interview generation tests",
+      "operations": 100,
+      "failures": 0,
+      "durationMs": 1.17,
+      "minMs": 0,
+      "p50Ms": 0.01,
+      "p95Ms": 0.02,
+      "p99Ms": 0.25,
+      "maxMs": 0.25,
+      "opsPerSecond": 85594.45,
+      "reliability": 100
+    },
+    {
+      "name": "Interview response analysis tests",
+      "operations": 500,
+      "failures": 0,
+      "durationMs": 2.67,
+      "minMs": 0,
+      "p50Ms": 0,
+      "p95Ms": 0.01,
+      "p99Ms": 0.03,
+      "maxMs": 0.36,
+      "opsPerSecond": 187546.89,
+      "reliability": 100
+    },
+    {
+      "name": "Recommendation tests",
+      "operations": 100,
+      "failures": 0,
+      "durationMs": 1.33,
+      "minMs": 0,
+      "p50Ms": 0.01,
+      "p95Ms": 0.03,
+      "p99Ms": 0.43,
+      "maxMs": 0.43,
+      "opsPerSecond": 74996.25,
+      "reliability": 100
+    },
+    {
+      "name": "Mock voice interview tests",
+      "operations": 100,
+      "failures": 0,
+      "durationMs": 2.02,
+      "minMs": 0.02,
+      "p50Ms": 0.07,
+      "p95Ms": 0.26,
+      "p99Ms": 1.57,
+      "maxMs": 1.57,
+      "opsPerSecond": 49470.66,
+      "reliability": 100
+    },
+    {
+      "name": "Complete workflow tests",
+      "operations": 100,
+      "failures": 0,
+      "durationMs": 27.03,
+      "minMs": 0.76,
+      "p50Ms": 1.32,
+      "p95Ms": 2.24,
+      "p99Ms": 22.07,
+      "maxMs": 22.07,
+      "opsPerSecond": 3699.26,
+      "reliability": 100
+    },
+    {
+      "name": "UI page responsiveness",
+      "operations": 7,
+      "failures": 0,
+      "durationMs": 1752.24,
+      "minMs": 263.95,
+      "p50Ms": 1110.89,
+      "p95Ms": 1631.54,
+      "p99Ms": 1631.54,
+      "maxMs": 1631.54,
+      "opsPerSecond": 3.99,
+      "reliability": 100
+    },
+    {
+      "name": "API recruiter concurrency probe",
+      "operations": 100,
+      "failures": 0,
+      "durationMs": 1145.25,
+      "minMs": 73.83,
+      "p50Ms": 246.59,
+      "p95Ms": 319.2,
+      "p99Ms": 586.33,
+      "maxMs": 586.33,
+      "opsPerSecond": 87.32,
+      "reliability": 100
+    }
+  ],
+  "memory": [
+    {
+      "label": "start",
+      "rssMb": 68.3,
+      "heapUsedMb": 9.68,
+      "heapTotalMb": 17.32
+    },
+    {
+      "label": "after data generation",
+      "rssMb": 69.42,
+      "heapUsedMb": 10.92,
+      "heapTotalMb": 17.73
+    },
+    {
+      "label": "after resume parsing",
+      "rssMb": 69.73,
+      "heapUsedMb": 11.16,
+      "heapTotalMb": 17.73
+    },
+    {
+      "label": "after JD matching",
+      "rssMb": 74.28,
+      "heapUsedMb": 13.23,
+      "heapTotalMb": 18.57
+    },
+    {
+      "label": "after interview generation",
+      "rssMb": 74.5,
+      "heapUsedMb": 10.07,
+      "heapTotalMb": 19.57
+    },
+    {
+      "label": "after interview analysis",
+      "rssMb": 74.53,
+      "heapUsedMb": 11.3,
+      "heapTotalMb": 19.57
+    },
+    {
+      "label": "after recommendations",
+      "rssMb": 74.6,
+      "heapUsedMb": 11.62,
+      "heapTotalMb": 19.57
+    },
+    {
+      "label": "after workflows",
+      "rssMb": 75.21,
+      "heapUsedMb": 10.31,
+      "heapTotalMb": 19.57
+    },
+    {
+      "label": "after UI/API probes",
+      "rssMb": 90.5,
+      "heapUsedMb": 15.56,
+      "heapTotalMb": 31.57
+    }
+  ]
+}
